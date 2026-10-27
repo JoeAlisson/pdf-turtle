@@ -29,8 +29,8 @@ func TestRenderBundleByNameHandler(t *testing.T) {
 	ctx = getContextWithTestConfig(ctx)
 
 	endpoint := getEnvOrDefault("S3_ENDPOINT", "localhost:9000")
-	accessKey := getEnvOrDefault("S3_ACCESS_KEY", "minio")
-	secretKey := getEnvOrDefault("S3_SECRET_KEY", "minio123")
+	accessKey := getEnvOrDefault("S3_ACCESS_KEY", "rustfs")
+	secretKey := getEnvOrDefault("S3_SECRET_KEY", "rustfs123")
 	bucketName := "test-render-bundle-by-name"
 
 	mc, err := minio.New(endpoint, &minio.Options{

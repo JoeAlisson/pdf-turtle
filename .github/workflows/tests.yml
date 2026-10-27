@@ -20,7 +20,7 @@ jobs:
       - uses: browser-actions/setup-chrome@v2.1.2
       - uses: actions/setup-go@v7
         with:
-          go-version: '>=1.27.0'
+          go-version-file: 'go.mod'
       - name: Run vet
         run: go vet .
       - name: Tests

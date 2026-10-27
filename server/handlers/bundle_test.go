@@ -25,8 +25,8 @@ import (
 func TestSaveHtmlBundleHandler(t *testing.T) {
 	ctx := context.Background()
 	endpoint := getEnvOrDefault("S3_ENDPOINT", "localhost:9000")
-	accessKey := getEnvOrDefault("S3_ACCESS_KEY", "minio")
-	secretKey := getEnvOrDefault("S3_SECRET_KEY", "minio123")
+	accessKey := getEnvOrDefault("S3_ACCESS_KEY", "rustfs")
+	secretKey := getEnvOrDefault("S3_SECRET_KEY", "rustfs123")
 	bucketName := "test-save-html-bundle"
 
 	mc, err := minio.New(endpoint, &minio.Options{
@@ -228,8 +228,8 @@ func TestSaveHtmlBundleHandler(t *testing.T) {
 func TestGetHtmlBundleHandler(t *testing.T) {
 	ctx := context.Background()
 	endpoint := getEnvOrDefault("S3_ENDPOINT", "localhost:9000")
-	accessKey := getEnvOrDefault("S3_ACCESS_KEY", "minio")
-	secretKey := getEnvOrDefault("S3_SECRET_KEY", "minio123")
+	accessKey := getEnvOrDefault("S3_ACCESS_KEY", "rustfs")
+	secretKey := getEnvOrDefault("S3_SECRET_KEY", "rustfs123")
 	bucketName := "test-get-html-bundle"
 
 	mc, err := minio.New(endpoint, &minio.Options{
@@ -358,8 +358,8 @@ func TestGetHtmlBundleHandler(t *testing.T) {
 func TestListHtmlBundleHandler(t *testing.T) {
 	ctx := context.Background()
 	endpoint := getEnvOrDefault("S3_ENDPOINT", "localhost:9000")
-	accessKey := getEnvOrDefault("S3_ACCESS_KEY", "minio")
-	secretKey := getEnvOrDefault("S3_SECRET_KEY", "minio123")
+	accessKey := getEnvOrDefault("S3_ACCESS_KEY", "rustfs")
+	secretKey := getEnvOrDefault("S3_SECRET_KEY", "rustfs123")
 	bucketName := "test-list-html-bundle"
 
 	mc, err := minio.New(endpoint, &minio.Options{

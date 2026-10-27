@@ -5,9 +5,10 @@ package bundles
 import (
 	"bytes"
 	"context"
-	"github.com/minio/minio-go/v7/pkg/credentials"
 	"os"
 	"testing"
+
+	"github.com/minio/minio-go/v7/pkg/credentials"
 
 	"github.com/minio/minio-go/v7"
 )
@@ -15,8 +16,8 @@ import (
 func TestMinioStore_Save(t *testing.T) {
 	ctx := context.Background()
 	endpoint := getEnvOrDefault("S3_ENDPOINT", "localhost:9000")
-	accessKey := getEnvOrDefault("S3_ACCESS_KEY", "minio")
-	secretKey := getEnvOrDefault("S3_SECRET_KEY", "minio123")
+	accessKey := getEnvOrDefault("S3_ACCESS_KEY", "rustfs")
+	secretKey := getEnvOrDefault("S3_SECRET_KEY", "rustfs123")
 	bucketName := "test-save-html-bundle"
 
 	mc, err := minio.New(endpoint, &minio.Options{
